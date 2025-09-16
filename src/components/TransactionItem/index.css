@@ -1,0 +1,63 @@
+.deleteimg {
+  width: 2vw;
+  height: 3vh;
+}
+.container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  align-content: center;
+  align-self: center;
+  width: 30vw;
+  border-bottom: 1px solid #7e858e;
+}
+li {
+  list-style-type: none;
+}
+h {
+  width: 30vw;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-self: center;
+  margin: 0px;
+  align-content: center;
+  align-items: center;
+}
+button {
+  background-color: white;
+  outline: none;
+  border: 0px;
+  cursor: pointer;
+}
+@media (max-width: 767px) {
+  .deleteimg {
+    width: 3vw;
+    height: 3vh;
+  }
+  .container {
+    display: flex;
+    width: 50vw;
+    border-bottom: 1px solid #7e858e;
+  }
+  li {
+    list-style-type: none;
+    width: 100vw;
+    height: 30vh;
+    margin: 0px;
+  }
+  h {
+    display: flex;
+    flex-direction: column;
+    margin: 0px;
+  }
+  button {
+    background-color: white;
+    outline: none;
+    border: 0px;
+    cursor: pointer;
+  }
+  p {
+    font-size: 10px;
+  }
+}

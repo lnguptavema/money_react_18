@@ -1,0 +1,155 @@
+.welcomeCard {
+  background-color: #ede9fe;
+  padding: 20px;
+  border-radius: 15px;
+}
+.mainContainer {
+  padding: 20px;
+  height: 120vh;
+}
+.ulTransactionItems {
+  border: 1px solid #7e858e;
+  margin-top: 0px;
+  width: 35vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-self: center;
+}
+span {
+  color: #0b69ff;
+  font-weight: 700;
+}
+.richard {
+  font-size: 25px;
+}
+.rsParagraph {
+  font-size: 25px;
+}
+.addTransactionCard {
+  border: 1px solid black;
+  padding: 10px;
+  width: 30vw;
+  height: 55vh;
+}
+input {
+  margin: 10px;
+  height: 4vh;
+}
+select {
+  width: 19vw;
+  height: 5vh;
+}
+.addButton {
+  background-color: #0b69ff;
+  color: white;
+  height: 5vh;
+  border: 0px;
+  margin-top: 10px;
+  outline: none;
+  cursor: pointer;
+  width: 7vw;
+  border-radius: 5px;
+}
+.thirdMainContainer {
+  display: flex;
+  justify-content: space-evenly;
+}
+.transactionItemCard {
+  border: 1px solid #7e858e;
+  width: 40vw;
+  display: flex;
+  padding: 10px;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.transactionItemHeadCard {
+  border: 1px solid #7e858e;
+  justify-content: space-evenly;
+  align-self: center;
+  display: flex;
+  font-weight: 700;
+  width: 35vw;
+}
+.empty {
+  font-size: 0px;
+}
+@media (max-width: 767px) {
+  .welcomeCard {
+    background-color: #ede9fe;
+    padding: 20px;
+    border-radius: 15px;
+  }
+  .mainContainer {
+    padding: 20px;
+    height: 180vh;
+  }
+  .ulTransactionItems {
+    border: 1px solid #7e858e;
+    margin: 0px;
+    width: 75vw;
+    display: flex;
+    height: 40vh;
+    flex-direction: column;
+  }
+  span {
+    color: #0b69ff;
+    font-weight: 700;
+  }
+  .richard {
+    font-size: 25px;
+  }
+  .rsParagraph {
+    font-size: 10px;
+  }
+  .addTransactionCard {
+    border: 1px solid black;
+    padding: 10px;
+    width: 80vw;
+    height:60vh;
+  }
+  input {
+    margin: 10px;
+    height: 5vh;
+  }
+  select {
+    width: 21vw;
+    height: 5vh;
+  }
+  .addButton {
+    background-color: #0b69ff;
+    color: white;
+    height: 5vh;
+    border: 0px;
+    margin-top: 10px;
+    outline: none;
+    cursor: pointer;
+    width: 12vw;
+    border-radius: 5px;
+  }
+  .thirdMainContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+  }
+  .transactionItemCard {
+    border: 1px solid #7e858e;
+    width: 80vw;
+    display: flex;
+    height: 60vh;
+    padding: 10px;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+  .transactionItemHeadCard {
+    border: 1px solid #7e858e;
+    justify-content: space-evenly;
+    align-self: center;
+    display: flex;
+    font-weight: 700;
+    width: 75vw;
+  }
+  .empty {
+    font-size: 0px;
+  }
+}
